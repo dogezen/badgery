@@ -116,7 +116,7 @@
   return stack(
     dir: ltr,
     box(
-      radius: 2pt,
+      radius: (left: 2pt),
       inset: 4pt,
       fill: base-fill-color,
       width: auto,
@@ -137,7 +137,7 @@
       dx: -4pt,
       dy: 0pt,
       box(
-        radius: 2pt,
+        radius: (right: 2pt),
         inset: 4pt,
         fill: base-fill-color,
         stroke: menu-end-stroke,
@@ -158,7 +158,6 @@
       dx: -4pt,
       dy: 0pt,
       box(
-        radius: 2pt,
         inset: 4pt,
         fill: base-fill-color,
         stroke: menu-middle-stroke,
